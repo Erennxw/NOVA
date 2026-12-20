@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a12"><meta name="description" content="NOVA — discover independent music.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<title>NOVA — Sound Beyond</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">N</span><span>NOVA<span class="dot">.</span></span></a>
+  <div class="top-actions"><span class="live-dot"></span><span class="live-label">DISCOVER MODE</span><button id="installBtn" class="install hidden">Install app</button><button class="avatar">Y</button></div>
+</header>
+<main>
+<section class="hero">
+ <div class="eyebrow"><span></span> YOUR SOUND. YOUR UNIVERSE.</div>
+ <h1>Find your<br><em>frequency.</em></h1>
+ <p>Explore a universe of independent sounds.</p>
+ <div class="searchbox"><span>⌕</span><input id="search" placeholder="Search tracks, artists, moods..." autocomplete="off"><button id="searchBtn">SEARCH ↗</button></div>
+ <div class="chips"><button class="chip active" data-q="trending">Trending</button><button class="chip" data-q="electronic">Electronic</button><button class="chip" data-q="hip hop">Hip-hop</button><button class="chip" data-q="ambient">Ambient</button><button class="chip" data-q="indie">Indie</button></div>
+</section>
+<section class="section-head"><div><div class="eyebrow">THE SOUND MAP</div><h2 id="sectionTitle">Trending now<span class="dot">.</span></h2></div><span id="resultCount" class="muted">Loading tracks…</span></section>
+<section id="tracks" class="track-grid"><div class="loading"><div class="spinner"></div> Tuning into the universe…</div></section>
+<section class="bottom-note"><span class="note-icon">✦</span><div><b>Independent sound, endless discovery.</b><p>Music availability depends on the artists and the Audius catalogue.</p></div></section>
+</main>
+<footer><span class="brand small"><span class="brand-mark">N</span> NOVA<span class="dot">.</span></span><span>MADE FOR THE MOMENT · 2026</span></footer>
+<div class="player" id="player">
+ <div class="now"><div class="cover mini" id="nowCover">N</div><div class="now-meta"><b id="nowTitle">Choose a track</b><span id="nowArtist">Your next favourite is out there.</span></div></div>
+ <div class="controls"><button id="prevBtn" aria-label="Previous">↶</button><button id="playBtn" class="play" aria-label="Play">▶</button><button id="nextBtn" aria-label="Next">↷</button></div>
+ <div class="progress-wrap"><span id="currentTime">0:00</span><input id="progress" type="range" min="0" max="100" value="0"><span id="duration">0:00</span></div>
+ <audio id="audio"></audio>
+</div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>

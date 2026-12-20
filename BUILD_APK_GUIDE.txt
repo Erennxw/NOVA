@@ -1,0 +1,24 @@
+NOVA ANDROID APK PROJECT
+========================
+This is the native Android WebView wrapper project for NOVA.
+
+To build an APK on a computer:
+1. Install Android Studio (with Android SDK) and JDK 17.
+2. Open this folder in Android Studio.
+3. Let Gradle sync finish.
+4. Select Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Debug APK output: app/build/outputs/apk/debug/app-debug.apk
+
+Cloud build using GitHub Actions:
+1. Create a new GitHub repository and upload all files in this folder.
+2. Open the repository's Actions tab.
+3. Run the workflow named "Build NOVA APK" (or push to main).
+4. Download the NOVA-debug-apk artifact from the completed workflow run.
+5. Extract app-debug.apk and install it on Android. You may need to allow installation from your browser/file manager.
+
+NOTES
+- This project is a WebView-based Android wrapper around the NOVA app.
+- Internet is required for Audius music catalogue/streaming.
+- Audius availability and track permissions determine what can play.
+- This project does not include Spotify's catalogue or claim 400x its size.
+- The APK has not been compiled in this environment because Android SDK/Gradle are not installed here.
